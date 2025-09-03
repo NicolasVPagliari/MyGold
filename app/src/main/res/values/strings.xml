@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Meu Ouro</string>
+    <string name="label_quantity">Quantidade</string>
+    <string name="label_price">Price</string>
+    <string name="empty_fields">Preencha os campos</string>
+    <string name="label_calculate">Calcular</string>
+    <string name="result">Total R$ %.2f</string>
+</resources>
